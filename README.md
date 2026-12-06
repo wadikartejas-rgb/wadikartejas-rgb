@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi there, I'm Tejas Wadikar 👋
+**AI-Augmented Full-Stack Product Engineer | Enterprise Operations & Automation Architect**
 
-<!--
-**wadikartejas-rgb/wadikartejas-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I identify real-world operational bottlenecks (Root Causes) and build production-grade, AI-powered software solutions from scratch.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Live Enterprise Projects
+
+1. **[TrainPulse OS](https://trainpulse-os.vercel.app/)** — *Enterprise L&D & Operations Intelligence ERP*
+   * **Problem Solved:** Eliminated tool-switching across Outlook, Teams, Canva, and Excel with a unified One-Window Workspace, 4-tier Corporate RBAC Hierarchy, and 5-second AI Excel Report Generation.
+   * **Tech:** React, Tailwind CSS, Python (FastAPI), SQLAlchemy, Pandas, OpenPyXL.
+
+2. **[DocuMind AI](https://documind-ai-psi-ebon.vercel.app/)** — *Enterprise Contract & Document Intelligence (RAG)*
+   * **Problem Solved:** Automated manual contract review with instant Risk & Compliance scoring, clause extraction, and grounded page-citation Q&A powered by Google Gemini AI & BM25 Retrieval.
+   * **Tech:** React, Python (FastAPI), Google Gemini API, PyPDF, Lightweight BM25 RAG.
+
+---
+
+### 🛠️ Core Tech Stack & Strengths
+* **Frontend:** React.js, Vite, Tailwind CSS, Responsive UI/UX
+* **Backend & AI:** Python, FastAPI, Google Gemini LLM, RAG Pipelines, REST APIs, JWT RBAC
+* **Data & Automation:** SQL, Pandas, OpenPyXL, Git/GitHub, Vercel Serverless
+
+---
+
+📍 **Location:** Mumbai / Thane, India | 💼 **Open to:** AI Product Engineer, Full-Stack AI Developer & Automation Architect Roles
