@@ -15,7 +15,10 @@ I identify real-world operational bottlenecks (Root Causes) and build production
    * **Problem Solved:** Automated manual contract review with instant Risk & Compliance scoring, clause extraction, and grounded page-citation Q&A powered by Google Gemini AI & BM25 Retrieval.
    * **Tech:** React, Python (FastAPI), Google Gemini API, PyPDF, Lightweight BM25 RAG.
 
----
+3. **[AutoOps Agent](https://autoops-agent.vercel.app/)** — *Autonomous Customer & Operations Escalation Engine*
+   * **Problem Solved:** Automated FinTech & Enterprise support triage with real-time sentiment scoring, SLA countdown tracking, department routing, and AI-drafted executive responses.
+   * **Tech:** React, Tailwind CSS, Python (FastAPI), Google Gemini API, OpenPyXL.
+
 
 ### 🛠️ Core Tech Stack & Strengths
 * **Frontend:** React.js, Vite, Tailwind CSS, Responsive UI/UX
