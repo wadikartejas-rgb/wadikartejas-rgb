@@ -36,4 +36,4 @@
 
 ---
 
-📍 **Location:** Mumbai / Thane, India | 💼 **Open to:** AI Product Engineer, Full-Stack AI Developer & Automation Architect Roles | 🌐 **Studio:** [Veloxia Systems](https://netlify.app)
+📍 **Location:** Mumbai / Thane, India | 💼 **Open to:** AI Product Engineer, Full-Stack AI Developer & Automation Architect Roles | 🌐 **Studio:** [Veloxia Systems] https://veloxia-systems.netlify.app/
