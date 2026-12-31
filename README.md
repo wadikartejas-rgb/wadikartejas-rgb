@@ -2,7 +2,7 @@
 
 **AI Product & Full-Stack Engineer** bridging **6+ years of enterprise Banking Collections (Bank of Baroda portfolio) & Senior L&D Operations** with **production-grade AI-Augmented Full-Stack Engineering**.
 
-- 🌐 **Verified AI Creator (Agensi.io):** Published [`Documind Contract Audit`](https://agensi.io) on the Agensi global AI marketplace.
+- 🌐 **Verified AI Creator (Agensi.io):** Published [`Documind Contract Audit`][(https://agensi.io)](https://www.agensi.io/creators/tejas-wadikar) on the Agensi global AI marketplace.
 ---
 - 🏢 **Founder & Builder — Veloxia Systems:**  **Live Website:** [veloxia-systems.netlify.app]
 *Engineering Intelligent Systems at Velocity — Enterprise AI, Custom ERPs & Commercial Business Software*
